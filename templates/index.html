@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+    <h1>CV Management System</h1>
+
+    <form action="/submit" method="POST">
+        
+        <h2>Personal Information</h2>
+        <label>Full Name:</label>
+        <input type="text" name="full_name" required><br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required><br><br>
+
+        <label>Phone:</label>
+        <input type="text" name="phone"><br><br>
+
+        <label>Address:</label>
+        <input type="text" name="address"><br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="date_of_birth"><br><br>
+
+        <h2>Education</h2>
+        <label>Degree:</label>
+        <input type="text" name="degree"><br><br>
+
+        <label>Institution:</label>
+        <input type="text" name="institution"><br><br>
+
+        <label>Field of Study:</label>
+        <input type="text" name="field_of_study"><br><br>
+
+        <label>Start Year:</label>
+        <input type="number" name="start_year"><br><br>
+
+        <label>End Year:</label>
+        <input type="number" name="end_year"><br><br>
+
+        <label>Grade:</label>
+        <input type="text" name="grade"><br><br>
+
+        <h2>Work Experience</h2>
+        <label>Job Title:</label>
+        <input type="text" name="job_title"><br><br>
+
+        <label>Company:</label>
+        <input type="text" name="company"><br><br>
+
+        <label>Location:</label>
+        <input type="text" name="location"><br><br>
+
+        <label>Start Year:</label>
+        <input type="number" name="exp_start_year"><br><br>
+
+        <label>End Year:</label>
+        <input type="number" name="exp_end_year"><br><br>
+
+        <h2>Skills</h2>
+        <label>Skill Name:</label>
+        <input type="text" name="skill_name"><br><br>
+
+        <label>Category:</label>
+        <input type="text" name="category"><br><br>
+
+        <label>Proficiency Level:</label>
+        <input type="text" name="proficiency_level"><br><br>
+
+        <h2>Projects</h2>
+        <label>Project Title:</label>
+        <input type="text" name="title"><br><br>
+
+        <label>Description:</label>
+        <input type="text" name="description"><br><br>
+
+        <label>Technologies Used:</label>
+        <input type="text" name="tech_used"><br><br>
+
+        <label>Year:</label>
+        <input type="number" name="year"><br><br>
+
+        <button type="submit">Submit CV</button>
+
+    </form>
+</div>
+</body>
+</html>

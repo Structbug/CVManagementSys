@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Submitted</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+
+        <div class="success-box">
+            <h2>✅ CV Submitted Successfully!</h2>
+            <p>Your information has been saved to the database.</p>
+        </div>
+
+        <h2>Personal Information</h2>
+        <div class="info-block">
+            <p><span>Full Name:</span> {{ data.full_name }}</p>
+            <p><span>Email:</span> {{ data.email }}</p>
+            <p><span>Phone:</span> {{ data.phone }}</p>
+            <p><span>Address:</span> {{ data.address }}</p>
+            <p><span>Date of Birth:</span> {{ data.date_of_birth }}</p>
+        </div>
+
+        <h2>Education</h2>
+        <div class="info-block">
+            <p><span>Degree:</span> {{ data.degree }}</p>
+            <p><span>Institution:</span> {{ data.institution }}</p>
+            <p><span>Field of Study:</span> {{ data.field_of_study }}</p>
+            <p><span>Start Year:</span> {{ data.start_year }}</p>
+            <p><span>End Year:</span> {{ data.end_year }}</p>
+            <p><span>Grade:</span> {{ data.grade }}</p>
+        </div>
+
+        <h2>Work Experience</h2>
+        <div class="info-block">
+            <p><span>Job Title:</span> {{ data.job_title }}</p>
+            <p><span>Company:</span> {{ data.company }}</p>
+            <p><span>Location:</span> {{ data.location }}</p>
+            <p><span>Start Year:</span> {{ data.exp_start_year }}</p>
+            <p><span>End Year:</span> {{ data.exp_end_year }}</p>
+        </div>
+
+        <h2>Skills</h2>
+        <div class="info-block">
+            <p><span>Skill:</span> {{ data.skill_name }}</p>
+            <p><span>Category:</span> {{ data.category }}</p>
+            <p><span>Proficiency:</span> {{ data.proficiency_level }}</p>
+        </div>
+
+        <h2>Projects</h2>
+        <div class="info-block">
+            <p><span>Title:</span> {{ data.title }}</p>
+            <p><span>Description:</span> {{ data.description }}</p>
+            <p><span>Technologies Used:</span> {{ data.tech_used }}</p>
+            <p><span>Year:</span> {{ data.year }}</p>
+        </div>
+
+        <div class="success-box">
+            <a href="/">Submit Another CV</a>
+        </div>
+
+    </div>
+</body>
+</html>
